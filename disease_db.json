@@ -1,0 +1,430 @@
+{
+  "Pepper__bell": {
+    "healthy": {
+      "description": "Bell pepper plant is healthy with normal leaf color and growth.",
+      "recommendation": "Maintain proper irrigation and balanced nutrition.",
+      "severity": "None",
+      "supplements": {
+        "organic": [
+          {
+            "name": "Vermicompost",
+            "usage": "Soil application",
+            "dosage": "200–300 g per plant",
+            "availability": "Local compost and agri stores",
+            "precautions": "Do not over-apply"
+          }
+        ],
+        "chemical": [
+          {
+            "name": "NPK 19:19:19",
+            "usage": "Foliar or soil application",
+            "dosage": "1–2 g per litre of water",
+            "availability": "Local fertilizer stores",
+            "precautions": "Avoid excessive dosage"
+          }
+        ]
+      }
+    },
+    "Bacterial_spot": {
+      "description": "Bacterial spot causes leaf and fruit lesions in pepper plants.",
+      "symptoms": ["Water-soaked leaf spots", "Dark fruit lesions"],
+      "causes": "Bacterial infection spread by rain splash and tools.",
+      "treatment": "Use bactericides and remove infected plant parts.",
+      "prevention": "Avoid overhead irrigation and use disease-free seeds.",
+      "severity": "Medium",
+      "supplements": {
+        "organic": [
+          {
+            "name": "Neem Oil",
+            "usage": "Foliar spray",
+            "dosage": "3 ml per litre",
+            "availability": "Local nursery stores",
+            "precautions": "Spray during early morning or evening"
+          }
+        ],
+        "chemical": [
+          {
+            "name": "Copper Oxychloride",
+            "usage": "Foliar spray",
+            "dosage": "2.5 g per litre",
+            "availability": "Agri input stores",
+            "precautions": "Wear gloves and mask"
+          }
+        ]
+      }
+    }
+  },
+
+  "Potato": {
+    "healthy": {
+      "description": "Potato plant is healthy with normal foliage.",
+      "recommendation": "Ensure proper drainage and nutrient supply.",
+      "severity": "None",
+      "supplements": {
+        "organic": [
+          {
+            "name": "Farm Yard Manure",
+            "usage": "Soil application",
+            "dosage": "1–2 kg per plant",
+            "availability": "Local farms and compost centers",
+            "precautions": "Apply well-decomposed manure"
+          }
+        ],
+        "chemical": [
+          {
+            "name": "Urea",
+            "usage": "Soil application",
+            "dosage": "1 g per litre",
+            "availability": "Local fertilizer stores",
+            "precautions": "Avoid overuse"
+          }
+        ]
+      }
+    },
+    "Early_blight": {
+      "description": "Fungal disease caused by Alternaria solani.",
+      "symptoms": ["Brown concentric leaf spots", "Leaf yellowing"],
+      "causes": "Warm temperatures and high humidity.",
+      "treatment": "Apply fungicides and remove infected leaves.",
+      "prevention": "Crop rotation and debris removal.",
+      "severity": "Medium",
+      "supplements": {
+        "organic": [
+          {
+            "name": "Trichoderma viride",
+            "usage": "Soil and foliar application",
+            "dosage": "5 g per litre",
+            "availability": "Local agri stores",
+            "precautions": "Do not mix with chemical fungicides"
+          }
+        ],
+        "chemical": [
+          {
+            "name": "Mancozeb",
+            "usage": "Foliar spray",
+            "dosage": "2 g per litre",
+            "availability": "Pesticide retailers",
+            "precautions": "Use protective clothing"
+          }
+        ]
+      }
+    },
+    "Late_blight": {
+      "description": "Severe disease caused by Phytophthora infestans.",
+      "symptoms": ["Dark leaf patches", "Rapid plant decay"],
+      "causes": "Cool and wet weather.",
+      "treatment": "Immediate fungicide application required.",
+      "prevention": "Avoid prolonged leaf wetness.",
+      "severity": "High",
+      "supplements": {
+        "organic": [
+          {
+            "name": "Neem Cake",
+            "usage": "Soil application",
+            "dosage": "100 g per plant",
+            "availability": "Local organic stores",
+            "precautions": "Apply before irrigation"
+          }
+        ],
+        "chemical": [
+          {
+            "name": "Metalaxyl",
+            "usage": "Foliar spray",
+            "dosage": "2 ml per litre",
+            "availability": "Agrochemical shops",
+            "precautions": "Follow label instructions strictly"
+          }
+        ]
+      }
+    }
+  },
+
+  "Tomato": {
+    "healthy": {
+      "description": "Tomato plant is healthy with vigorous growth.",
+      "recommendation": "Maintain proper fertilization and pest monitoring.",
+      "severity": "None",
+      "supplements": {
+        "organic": [
+          {
+            "name": "Vermicompost",
+            "usage": "Soil application",
+            "dosage": "250 g per plant",
+            "availability": "Local compost suppliers",
+            "precautions": "Do not over-apply"
+          }
+        ],
+        "chemical": [
+          {
+            "name": "NPK 19:19:19",
+            "usage": "Foliar spray",
+            "dosage": "1 g per litre",
+            "availability": "Local fertilizer stores",
+            "precautions": "Avoid spraying during high heat"
+          }
+        ]
+      }
+    },
+
+    "Bacterial_spot": {
+      "description": "Bacterial disease causing leaf and fruit lesions.",
+      "symptoms": ["Water-soaked spots", "Fruit blemishes"],
+      "causes": "Bacterial infection spread by rain.",
+      "treatment": "Use bactericides and remove infected parts.",
+      "prevention": "Avoid overhead irrigation.",
+      "severity": "Medium",
+      "supplements": {
+        "organic": [
+          {
+            "name": "Neem Oil",
+            "usage": "Foliar spray",
+            "dosage": "3 ml per litre",
+            "availability": "Nursery stores",
+            "precautions": "Do not spray under strong sunlight"
+          }
+        ],
+        "chemical": [
+          {
+            "name": "Copper Fungicide",
+            "usage": "Foliar spray",
+            "dosage": "2 g per litre",
+            "availability": "Agri input stores",
+            "precautions": "Wear protective gear"
+          }
+        ]
+      }
+    },
+
+    "Early_blight": {
+      "description": "Fungal disease affecting older tomato leaves.",
+      "symptoms": ["Brown concentric rings", "Leaf yellowing"],
+      "causes": "Warm, humid conditions.",
+      "treatment": "Apply fungicides regularly.",
+      "prevention": "Remove infected leaves.",
+      "severity": "Medium",
+      "supplements": {
+        "organic": [
+          {
+            "name": "Trichoderma",
+            "usage": "Soil + foliar",
+            "dosage": "5 g per litre",
+            "availability": "Local agri stores",
+            "precautions": "Avoid mixing with chemicals"
+          }
+        ],
+        "chemical": [
+          {
+            "name": "Chlorothalonil",
+            "usage": "Foliar spray",
+            "dosage": "2 ml per litre",
+            "availability": "Pesticide shops",
+            "precautions": "Follow safety instructions"
+          }
+        ]
+      }
+    },
+
+    "Late_blight": {
+      "description": "Highly destructive tomato disease.",
+      "symptoms": ["Dark blotches", "Rapid wilting"],
+      "causes": "Cool, wet climate.",
+      "treatment": "Immediate fungicide application.",
+      "prevention": "Ensure good airflow.",
+      "severity": "High",
+      "supplements": {
+        "organic": [
+          {
+            "name": "Neem Cake",
+            "usage": "Soil application",
+            "dosage": "100 g per plant",
+            "availability": "Organic stores",
+            "precautions": "Apply before watering"
+          }
+        ],
+        "chemical": [
+          {
+            "name": "Metalaxyl",
+            "usage": "Foliar spray",
+            "dosage": "2 ml per litre",
+            "availability": "Agrochemical stores",
+            "precautions": "Strictly follow label"
+          }
+        ]
+      }
+    },
+
+    "Leaf_Mold": {
+      "description": "Fungal disease common in humid conditions.",
+      "symptoms": ["Yellow upper leaf spots", "Green mold underneath"],
+      "causes": "High humidity.",
+      "treatment": "Use fungicides.",
+      "prevention": "Improve ventilation.",
+      "severity": "Low",
+      "supplements": {
+        "organic": [
+          {
+            "name": "Baking Soda Spray",
+            "usage": "Foliar spray",
+            "dosage": "1 tsp per litre",
+            "availability": "Local household stores",
+            "precautions": "Do not overuse"
+          }
+        ],
+        "chemical": [
+          {
+            "name": "Carbendazim",
+            "usage": "Foliar spray",
+            "dosage": "1 g per litre",
+            "availability": "Pesticide stores",
+            "precautions": "Avoid frequent application"
+          }
+        ]
+      }
+    },
+
+    "Septoria_leaf_spot": {
+      "description": "Fungal leaf disease causing spotting.",
+      "symptoms": ["Small circular spots", "Lower leaf drop"],
+      "causes": "Warm, wet conditions.",
+      "treatment": "Apply fungicides.",
+      "prevention": "Mulching and sanitation.",
+      "severity": "Medium",
+      "supplements": {
+        "organic": [
+          {
+            "name": "Neem Oil",
+            "usage": "Foliar spray",
+            "dosage": "3 ml per litre",
+            "availability": "Local nurseries",
+            "precautions": "Avoid midday spray"
+          }
+        ],
+        "chemical": [
+          {
+            "name": "Chlorothalonil",
+            "usage": "Foliar spray",
+            "dosage": "2 ml per litre",
+            "availability": "Agri stores",
+            "precautions": "Use protective equipment"
+          }
+        ]
+      }
+    },
+
+    "Target_Spot": {
+      "description": "Fungal disease causing concentric leaf lesions.",
+      "symptoms": ["Target-like spots"],
+      "causes": "Humid conditions.",
+      "treatment": "Fungicide application.",
+      "prevention": "Avoid wet foliage.",
+      "severity": "Medium",
+      "supplements": {
+        "organic": [
+          {
+            "name": "Garlic Extract Spray",
+            "usage": "Foliar spray",
+            "dosage": "5 ml per litre",
+            "availability": "Local organic suppliers",
+            "precautions": "Test on small area first"
+          }
+        ],
+        "chemical": [
+          {
+            "name": "Mancozeb",
+            "usage": "Foliar spray",
+            "dosage": "2 g per litre",
+            "availability": "Pesticide stores",
+            "precautions": "Avoid over-application"
+          }
+        ]
+      }
+    },
+
+    "Tomato_mosaic_virus": {
+      "description": "Viral disease causing mosaic leaf patterns.",
+      "symptoms": ["Mottled leaves", "Stunted growth"],
+      "causes": "Virus transmitted through contact.",
+      "treatment": "No chemical cure available.",
+      "prevention": "Remove infected plants.",
+      "severity": "High",
+      "supplements": {
+        "organic": [
+          {
+            "name": "Neem Oil",
+            "usage": "Preventive spray",
+            "dosage": "3 ml per litre",
+            "availability": "Local nurseries",
+            "precautions": "Does not cure virus"
+          }
+        ],
+        "chemical": [
+          {
+            "name": "Imidacloprid",
+            "usage": "Insect control spray",
+            "dosage": "0.5 ml per litre",
+            "availability": "Agri input stores",
+            "precautions": "Controls vectors, not virus"
+          }
+        ]
+      }
+    },
+
+    "Tomato_YellowLeaf_Curl_Virus": {
+      "description": "Virus transmitted by whiteflies.",
+      "symptoms": ["Yellow curled leaves", "Reduced yield"],
+      "causes": "Whitefly infestation.",
+      "treatment": "Control insect vectors.",
+      "prevention": "Use insect nets.",
+      "severity": "High",
+      "supplements": {
+        "organic": [
+          {
+            "name": "Neem Oil",
+            "usage": "Whitefly control",
+            "dosage": "3 ml per litre",
+            "availability": "Organic stores",
+            "precautions": "Spray regularly"
+          }
+        ],
+        "chemical": [
+          {
+            "name": "Thiamethoxam",
+            "usage": "Insecticide spray",
+            "dosage": "0.3 g per litre",
+            "availability": "Pesticide stores",
+            "precautions": "Use protective gear"
+          }
+        ]
+      }
+    },
+
+    "Spider_mites_Two_spotted_spider_mite": {
+      "description": "Spider mites damage leaves by sucking sap.",
+      "symptoms": ["Yellow speckles", "Webbing"],
+      "causes": "Hot and dry weather.",
+      "treatment": "Apply miticides.",
+      "prevention": "Maintain humidity.",
+      "severity": "Medium",
+      "supplements": {
+        "organic": [
+          {
+            "name": "Neem Oil",
+            "usage": "Foliar spray",
+            "dosage": "3 ml per litre",
+            "availability": "Local nurseries",
+            "precautions": "Repeat every 7 days"
+          }
+        ],
+        "chemical": [
+          {
+            "name": "Abamectin",
+            "usage": "Miticide spray",
+            "dosage": "0.5 ml per litre",
+            "availability": "Agrochemical stores",
+            "precautions": "Avoid repeated use"
+          }
+        ]
+      }
+    }
+  }
+}
